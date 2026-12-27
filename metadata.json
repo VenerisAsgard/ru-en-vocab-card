@@ -10,12 +10,15 @@
     "Description": "RU-EN vocabulary quiz with filtered dictionary, random no-repeat card order, single-mask frosted glass without a double outline, and cryptocurrency donation QR codes",
     "Description[ru]": "Карточка RU-EN с очищенным словарём, случайным порядком без повторов и стеклянной поверхностью с одним сглаженным краем",
     "Id": "ru-en-vocab-card",
-    "License": "GPL-3.0",
+    "License": "GPL-3.0-only",
     "Name": "RU-EN Vocab Card",
     "Name[ru]": "Карточка RU-EN",
     "Version": "1.18",
-    "Website": "https://github.com/VenerisAsgard",
-    "Copyright": "Copyright © 2026 VenerisAsgard"
+    "Website": "https://github.com/VenerisAsgard/ru-en-vocab-card",
+    "Copyright": "Copyright © 2026 VenerisAsgard",
+    "Category": "Education",
+    "Icon": "accessories-dictionary",
+    "BugReportUrl": "https://github.com/VenerisAsgard/ru-en-vocab-card/issues"
   },
   "X-Plasma-API-Minimum-Version": "6.0"
 }
