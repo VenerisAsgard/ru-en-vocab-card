@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 VenerisAsgard -->
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<kcfg xmlns="http://www.kde.org/kcfg/schema/kcfg"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/kcfg/schema/kcfg http://www.kde.org/kcfg/schema/kcfg.xsd">
+  <group name="General">
+    <entry name="words" type="String">
+      <default>[]</default>
+    </entry>
+    <entry name="dictionaryMigrationDone" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="dictionaryVersion" type="Int">
+      <default>0</default>
+    </entry>
+  </group>
+</kcfg>
